@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "FixSplineCircles",
+  "author": "niknikfilippov",
+  "description": {
+    "": "Replaces imported DXF spline-circles with real SketchCircle objects"
+  },
+  "version": "1.1.0",
+  "runOnStartup": false
+}
